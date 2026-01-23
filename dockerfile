@@ -22,4 +22,4 @@ RUN useradd -r -s /bin/false runtime
 USER runtime
 
 # Railway inyecta PORT
-ENTRYPOINT ["sh", "-c", "java -Dserver.port=$PORT -jar app.jar"]
+ENTRYPOINT ["java", "-jar", "app.jar"]
